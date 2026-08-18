@@ -76,7 +76,7 @@ class CfdiCalculatorTest extends TestCase
 
     public function test_calculates_cfdi_totals_correctly(): void
     {
-        $jsonPath = base_path('resources/cfdi/input/enegence.json');
+        $jsonPath = base_path('resources/cfdi/input/example.json');
 
         $data = json_decode(
             file_get_contents($jsonPath),

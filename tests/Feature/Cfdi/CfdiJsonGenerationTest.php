@@ -11,7 +11,7 @@ class CfdiJsonGenerationTest extends TestCase
 {
     public function test_cfdi_can_be_generated_from_input_json(): void
     {
-        $jsonPath = base_path('resources/cfdi/input/enegence.json');
+        $jsonPath = base_path('resources/cfdi/input/example.json');
 
         $this->assertFileExists($jsonPath);
 
