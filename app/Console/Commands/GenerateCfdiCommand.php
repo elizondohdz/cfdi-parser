@@ -56,7 +56,11 @@ class GenerateCfdiCommand extends Command
         } catch (\Throwable $exception) {
             $this->error($exception->getMessage());
 
-            return self::FAILURE;
+        foreach ($exception->errors as $error) {
+            $this->line(" - {$error}");
+        }
+    
+        return self::FAILURE;
         }
     }
 }

@@ -17,8 +17,6 @@ final class CfdiService
 
     /**
      * @return array{
-     *     xml: DOMDocument,
-     *     validation: CfdiValidationResult
      * }
      */
     public function generate(
